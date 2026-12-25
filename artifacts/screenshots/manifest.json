@@ -1,0 +1,174 @@
+{
+  "capturedAt": "2026-12-25T22:16:02.539Z",
+  "base": "http://127.0.0.1:4173",
+  "entries": [
+    {
+      "file": "desktop-01-katalog.png",
+      "description": "Katalog przepisów — widok domyślny (1440×900)",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "fullPage": false,
+      "width": 1440,
+      "height": 900,
+      "bytes": 592916
+    },
+    {
+      "file": "desktop-02-katalog-filtry.png",
+      "description": "Katalog — wyszukiwanie „twaróg” zawęża listę do 3 przepisów",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "fullPage": false,
+      "width": 1440,
+      "height": 900,
+      "bytes": 550191
+    },
+    {
+      "file": "desktop-03-ulubione.png",
+      "description": "Ulubione — trzy zapisane przepisy",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "fullPage": false,
+      "width": 1440,
+      "height": 900,
+      "bytes": 312013
+    },
+    {
+      "file": "desktop-04-przepis.png",
+      "description": "Szczegóły przepisu „Pierogi ruskie” z porcjami i listą składników",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "fullPage": false,
+      "width": 1440,
+      "height": 900,
+      "bytes": 378377
+    },
+    {
+      "file": "desktop-05-plan.png",
+      "description": "Plan tygodnia — siedem zaplanowanych posiłków",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "fullPage": false,
+      "width": 1440,
+      "height": 900,
+      "bytes": 292465
+    },
+    {
+      "file": "desktop-06-zakupy.png",
+      "description": "Lista zakupów — pozycje z planu, dwie kupione i ręcznie dodana kawa",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "fullPage": false,
+      "width": 1440,
+      "height": 900,
+      "bytes": 241886
+    },
+    {
+      "file": "desktop-07-nowy-przepis.png",
+      "description": "Formularz „Dodaj własny przepis” z wypełnionymi danymi i podglądem składników",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "fullPage": false,
+      "width": 1440,
+      "height": 900,
+      "bytes": 304811
+    },
+    {
+      "file": "mobile-01-katalog.png",
+      "description": "Katalog przepisów na telefonie 390×844 (widok z dolną nawigacją)",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "fullPage": false,
+      "width": 780,
+      "height": 1688,
+      "bytes": 505684
+    },
+    {
+      "file": "mobile-02-ulubione.png",
+      "description": "Ulubione na telefonie — dwa zapisane przepisy",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "fullPage": false,
+      "width": 780,
+      "height": 1688,
+      "bytes": 419992
+    },
+    {
+      "file": "mobile-03-przepis.png",
+      "description": "Szczegóły przepisu na telefonie — nagłówek, ilustracja i akcje",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "fullPage": false,
+      "width": 780,
+      "height": 1688,
+      "bytes": 374875
+    },
+    {
+      "file": "mobile-03b-przepis-full.png",
+      "description": "Szczegóły przepisu na telefonie — cała strona",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "fullPage": true,
+      "width": 780,
+      "height": 5404,
+      "bytes": 774807
+    },
+    {
+      "file": "mobile-04-plan.png",
+      "description": "Plan tygodnia na telefonie — jeden dzień w kolumnie, 4 zaplanowane posiłki",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "fullPage": false,
+      "width": 780,
+      "height": 1688,
+      "bytes": 260154
+    },
+    {
+      "file": "mobile-05-zakupy.png",
+      "description": "Lista zakupów na telefonie — postęp, pozycje z planu i pierwsza kupiona",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "fullPage": false,
+      "width": 780,
+      "height": 1688,
+      "bytes": 242665
+    },
+    {
+      "file": "mobile-06-nowy-przepis.png",
+      "description": "Formularz nowego przepisu na telefonie",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "fullPage": false,
+      "width": 780,
+      "height": 1688,
+      "bytes": 219682
+    }
+  ]
+}

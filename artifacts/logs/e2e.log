@@ -1,0 +1,133 @@
+
+> kulinaria-mvp-r02@0.2.0 test:e2e
+> npm run build && playwright test
+
+
+> kulinaria-mvp-r02@0.2.0 build
+> vite build
+
+vite v8.4.6 building client environment for production...
+transforming...
+✓ 2265 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/manifest.webmanifest                                    1.13 kB
+dist/index.html                                              1.27 kB │ gzip:   0.60 kB
+dist/assets/manrope-latin-ext-wght-normal-pZew50i2.woff2    14.43 kB
+dist/assets/manrope-latin-wght-normal-DJf-PKTH.woff2        23.58 kB
+dist/assets/fraunces-latin-ext-wght-normal-Dsj5qaSl.woff2   31.44 kB
+dist/assets/fraunces-latin-wght-normal-C_9eyBM5.woff2       34.98 kB
+dist/assets/fraunces-latin-ext-wght-italic-D5k_M-mx.woff2   38.28 kB
+dist/assets/fraunces-latin-wght-italic-CKEBsifK.woff2       44.14 kB
+dist/assets/index-BHj0RP6s.css                              49.38 kB │ gzip:  10.12 kB
+dist/assets/workbox-window.prod.es5-D9feCSCI.js              5.69 kB │ gzip:   2.23 kB
+dist/assets/index-CAjg7q8z.js                              355.13 kB │ gzip: 109.07 kB
+
+✓ built in 211ms
+
+PWA v2.0.0
+mode      generateSW
+precache  23 entries (781.54 KiB)
+files generated
+  dist/sw.js
+  dist/workbox-9c191d2f.js
+
+Running 94 tests using 4 workers
+
+  ✓   2 [desktop-chromium] › tests/accessibility.spec.js:134:3 › Dostępność i obsługa klawiaturą › klawiatura: skip link, skrót „/”, Escape i pułapka fokusu w modalu (3.0s)
+  ✓   3 [desktop-chromium] › tests/accessibility.spec.js:222:3 › Dostępność i obsługa klawiaturą › ikony dekoracyjne są ukryte przed czytnikami, a przyciski mają nazwy (3.0s)
+  ✓   5 [desktop-chromium] › tests/catalog.spec.js:29:3 › Katalog przepisów › wyświetla 12 przepisów startowych i oznaczenie wydania R02 (863ms)
+  ✓   4 [desktop-chromium] › tests/accessibility.spec.js:103:3 › Dostępność i obsługa klawiaturą › modale (wybór przepisu i potwierdzenie) są dostępne i mają poprawny fokus (4.7s)
+  ✓   6 [desktop-chromium] › tests/catalog.spec.js:42:3 › Katalog przepisów › wyszukuje po nazwie i składnikach, ignoruje polskie znaki i czyści frazę (1.9s)
+  ✓   7 [desktop-chromium] › tests/catalog.spec.js:95:3 › Katalog przepisów › filtruje po kategorii i czasie, sortuje i resetuje filtry z synchronizacją URL (1.5s)
+  ✓   8 [desktop-chromium] › tests/catalog.spec.js:141:3 › Katalog przepisów › sortowanie po ocenie, czasie i alfabetycznie (1.6s)
+  ✓   9 [desktop-chromium] › tests/catalog.spec.js:176:3 › Katalog przepisów › deep link z parametrami, powrót z detalu i reset przez nawigację (3.0s)
+  ✓  11 [desktop-chromium] › tests/catalog.spec.js:273:3 › Katalog przepisów › nieznana trasa i obca kotwica prowadzą do katalogu lub strony 404 (1.7s)
+  ✓  10 [desktop-chromium] › tests/catalog.spec.js:218:3 › Katalog przepisów › ulubione z katalogu zapisują się w IndexedDB i przetrwają odświeżenie (4.2s)
+  ✓  12 [desktop-chromium] › tests/custom-recipe.spec.js:27:3 › Własne przepisy › walidacja formularza: puste pola, nierozpoznane składniki i zbyt krótki krok (3.6s)
+  ✓  13 [desktop-chromium] › tests/custom-recipe.spec.js:90:3 › Własne przepisy › podgląd karty, wybór wyglądu i zapis nowego przepisu (3.7s)
+  ✓  15 [desktop-chromium] › tests/custom-recipe.spec.js:348:3 › Własne przepisy › anulowanie formularza wraca do katalogu bez zapisywania (1.1s)
+  ✓  16 [desktop-chromium] › tests/indexeddb.spec.js:32:3 › IndexedDB — trwałość i odporność danych › schemat bazy: wersja, magazyny, klucze, indeksy i dane startowe (892ms)
+  ✓   1 [desktop-chromium] › tests/accessibility.spec.js:45:3 › Dostępność i obsługa klawiaturą › główne widoki przechodzą audyt axe-core (WCAG 2.0/2.1/2.2 A i AA) bez naruszeń poważnych (12.8s)
+  ✓  19 [desktop-chromium] › tests/indexeddb.spec.js:267:3 › IndexedDB — trwałość i odporność danych › brak rekordu planu i uszkodzone dane planu są bezpiecznie normalizowane (2.0s)
+  ✓  20 [desktop-chromium] › tests/indexeddb.spec.js:302:3 › IndexedDB — trwałość i odporność danych › świeża baza powstaje po usunięciu IndexedDB (jak pierwsza wizyta) (2.5s)
+  ✓  17 [desktop-chromium] › tests/indexeddb.spec.js:106:3 › IndexedDB — trwałość i odporność danych › zapisuje wszystkie typy danych z metadanymi i odtwarza je po odświeżeniu (5.3s)
+  ✓  18 [desktop-chromium] › tests/indexeddb.spec.js:211:3 › IndexedDB — trwałość i odporność danych › ponowne wgranie przepisów startowych zachowuje własne przepisy i pozostałe dane (5.1s)
+  ✓  21 [desktop-chromium] › tests/indexeddb.spec.js:333:3 › IndexedDB — trwałość i odporność danych › brak dostępnego IndexedDB pokazuje czytelny ekran błędu zamiast pustej strony (836ms)
+  ✓  14 [desktop-chromium] › tests/custom-recipe.spec.js:225:3 › Własne przepisy › pełny cykl: ulubione, plan, zakupy i kaskadowe usunięcie przepisu (8.7s)
+  ✓  23 [desktop-chromium] › tests/planner.spec.js:81:3 › Plan tygodnia › modal wyboru: wyszukiwanie, pusty wynik, Escape i przywracanie listy (1.9s)
+  ✓  22 [desktop-chromium] › tests/planner.spec.js:5:3 › Plan tygodnia › przypisywanie, zmiana i usuwanie posiłku (3.6s)
+  ✓  26 [desktop-chromium] › tests/pwa.spec.js:36:3 › PWA — manifest, Service Worker i tryb offline › manifest jest kompletny, ikony mają właściwe wymiary, a linki w HTML wskazują zasoby PWA (1.5s)
+  ✓  24 [desktop-chromium] › tests/planner.spec.js:117:3 › Plan tygodnia › plan trafia na listę zakupów i scala składniki z dwóch przepisów (3.4s)
+  ✓  25 [desktop-chromium] › tests/planner.spec.js:189:3 › Plan tygodnia › czyszczenie planu wymaga potwierdzenia i nie rusza listy zakupów (3.4s)
+  ✓  28 [desktop-chromium] › tests/pwa.spec.js:118:3 › PWA — manifest, Service Worker i tryb offline › Service Worker rejestruje się, przejmuje stronę i precache zawiera cały app shell (1.4s)
+  ✓  30 [desktop-chromium] › tests/pwa.spec.js:292:3 › PWA — manifest, Service Worker i tryb offline › zdarzenie beforeinstallprompt pokazuje przycisk instalacji i wywołuje prompt (1.6s)
+  ✓  29 [desktop-chromium] › tests/pwa.spec.js:265:3 › PWA — manifest, Service Worker i tryb offline › offline: bezpośrednie wejście z adresem trasy (hash) i widok formularza działają z cache (2.4s)
+  ✓  31 [desktop-chromium] › tests/pwa.spec.js:317:3 › PWA — manifest, Service Worker i tryb offline › aktualizacja Service Workera: przycisk „Odśwież” i zamknięcie powiadomienia (1.1s)
+  ✓  32 [desktop-chromium] › tests/recipe-detail.spec.js:5:3 › Szczegóły przepisu › deep link otwiera przepis z pełnymi danymi i składnikami (892ms)
+  ✓  34 [desktop-chromium] › tests/recipe-detail.spec.js:70:3 › Szczegóły przepisu › dodawanie do listy zakupów uwzględnia liczbę porcji i scala pozycje (1.6s)
+  ✓  35 [desktop-chromium] › tests/recipe-detail.spec.js:107:3 › Szczegóły przepisu › odhaczanie kroków przygotowania pokazuje postęp i gratulacje (1.8s)
+  ✓  27 [desktop-chromium] › tests/pwa.spec.js:179:3 › PWA — manifest, Service Worker i tryb offline › offline: app shell, nawigacja hash, ulubione, plan i zakupy działają bez sieci (4.7s)
+  ✓  37 [desktop-chromium] › tests/recipe-detail.spec.js:168:3 › Szczegóły przepisu › nieistniejący przepis pokazuje przyjazny komunikat (1.0s)
+  ✓  36 [desktop-chromium] › tests/recipe-detail.spec.js:139:3 › Szczegóły przepisu › ulubione z detalu i trwałość po odświeżeniu (1.7s)
+  ✓  33 [desktop-chromium] › tests/recipe-detail.spec.js:29:3 › Szczegóły przepisu › skalowanie porcji przelicza składniki i respektuje zakres 1–24 (4.6s)
+  ✓  40 [desktop-chromium] › tests/responsive.spec.js:144:3 › Responsywność i układ › siatka katalogu zmienia liczbę kolumn wraz z szerokością ekranu (2.7s)
+  ✓  41 [desktop-chromium] › tests/responsive.spec.js:174:3 › Responsywność i układ › układ detalu, planu, zakupów i formularza na desktopie, tablecie i telefonie (2.8s)
+  ✓  38 [desktop-chromium] › tests/responsive.spec.js:46:3 › Responsywność i układ › brak poziomego przewijania na wszystkich szerokościach i widokach (5.5s)
+  ✓  43 [desktop-chromium] › tests/responsive.spec.js:445:3 › Responsywność i układ › respektuje prefers-reduced-motion (871ms)
+  ✓  44 [desktop-chromium] › tests/shopping.spec.js:16:3 › Lista zakupów › ręczne dodawanie, walidacja i scalanie pozycji (2.3s)
+  ✓  45 [desktop-chromium] › tests/shopping.spec.js:98:3 › Lista zakupów › odhaczanie, postęp, sekcja kupione, czyszczenie i usuwanie pozycji (2.3s)
+  ✓  46 [desktop-chromium] › tests/shopping.spec.js:182:3 › Lista zakupów › dodawanie z planu tygodnia na stronie zakupów i trwałość listy (2.3s)
+  ✓  47 [desktop-chromium] › tests/shopping.spec.js:223:3 › Lista zakupów › ponowne dodanie przepisu scala tylko z pozycjami niekupionymi (1.9s)
+  ✓  49 [mobile-chromium] › tests/accessibility.spec.js:103:3 › Dostępność i obsługa klawiaturą › modale (wybór przepisu i potwierdzenie) są dostępne i mają poprawny fokus (4.3s)
+  ✓  39 [desktop-chromium] › tests/responsive.spec.js:73:3 › Responsywność i układ › nawigacja: sidebar od 1024 px, nagłówek i dolny pasek poniżej 1024 px (16.3s)
+  ✓  50 [mobile-chromium] › tests/accessibility.spec.js:134:3 › Dostępność i obsługa klawiaturą › klawiatura: skip link, skrót „/”, Escape i pułapka fokusu w modalu (2.2s)
+  ✓  51 [mobile-chromium] › tests/catalog.spec.js:29:3 › Katalog przepisów › wyświetla 12 przepisów startowych i oznaczenie wydania R02 (557ms)
+  ✓  53 [mobile-chromium] › tests/catalog.spec.js:42:3 › Katalog przepisów › wyszukuje po nazwie i składnikach, ignoruje polskie znaki i czyści frazę (1.2s)
+  ✓  48 [mobile-chromium] › tests/accessibility.spec.js:45:3 › Dostępność i obsługa klawiaturą › główne widoki przechodzą audyt axe-core (WCAG 2.0/2.1/2.2 A i AA) bez naruszeń poważnych (9.6s)
+  ✓  54 [mobile-chromium] › tests/catalog.spec.js:95:3 › Katalog przepisów › filtruje po kategorii i czasie, sortuje i resetuje filtry z synchronizacją URL (1.3s)
+  ✓  56 [mobile-chromium] › tests/catalog.spec.js:141:3 › Katalog przepisów › sortowanie po ocenie, czasie i alfabetycznie (793ms)
+  ✓  52 [mobile-chromium] › tests/accessibility.spec.js:222:3 › Dostępność i obsługa klawiaturą › ikony dekoracyjne są ukryte przed czytnikami, a przyciski mają nazwy (3.7s)
+  ✓  55 [mobile-chromium] › tests/catalog.spec.js:176:3 › Katalog przepisów › deep link z parametrami, powrót z detalu i reset przez nawigację (2.0s)
+  ✓  58 [mobile-chromium] › tests/catalog.spec.js:273:3 › Katalog przepisów › nieznana trasa i obca kotwica prowadzą do katalogu lub strony 404 (1.0s)
+  ✓  42 [desktop-chromium] › tests/responsive.spec.js:276:3 › Responsywność i układ › mobile 390 i 320 px: dolna nawigacja, modal wyboru, dotyk i czytelność (20.0s)
+  ✓  57 [mobile-chromium] › tests/catalog.spec.js:218:3 › Katalog przepisów › ulubione z katalogu zapisują się w IndexedDB i przetrwają odświeżenie (3.9s)
+  ✓  59 [mobile-chromium] › tests/custom-recipe.spec.js:27:3 › Własne przepisy › walidacja formularza: puste pola, nierozpoznane składniki i zbyt krótki krok (3.0s)
+  ✓  60 [mobile-chromium] › tests/custom-recipe.spec.js:90:3 › Własne przepisy › podgląd karty, wybór wyglądu i zapis nowego przepisu (3.2s)
+  ✓  62 [mobile-chromium] › tests/custom-recipe.spec.js:348:3 › Własne przepisy › anulowanie formularza wraca do katalogu bez zapisywania (1.0s)
+  ✓  63 [mobile-chromium] › tests/indexeddb.spec.js:32:3 › IndexedDB — trwałość i odporność danych › schemat bazy: wersja, magazyny, klucze, indeksy i dane startowe (765ms)
+  ✓  66 [mobile-chromium] › tests/indexeddb.spec.js:267:3 › IndexedDB — trwałość i odporność danych › brak rekordu planu i uszkodzone dane planu są bezpiecznie normalizowane (592ms)
+  ✓  67 [mobile-chromium] › tests/indexeddb.spec.js:302:3 › IndexedDB — trwałość i odporność danych › świeża baza powstaje po usunięciu IndexedDB (jak pierwsza wizyta) (2.2s)
+  ✓  68 [mobile-chromium] › tests/indexeddb.spec.js:333:3 › IndexedDB — trwałość i odporność danych › brak dostępnego IndexedDB pokazuje czytelny ekran błędu zamiast pustej strony (503ms)
+  ✓  61 [mobile-chromium] › tests/custom-recipe.spec.js:225:3 › Własne przepisy › pełny cykl: ulubione, plan, zakupy i kaskadowe usunięcie przepisu (6.3s)
+  ✓  64 [mobile-chromium] › tests/indexeddb.spec.js:106:3 › IndexedDB — trwałość i odporność danych › zapisuje wszystkie typy danych z metadanymi i odtwarza je po odświeżeniu (5.4s)
+  ✓  70 [mobile-chromium] › tests/planner.spec.js:81:3 › Plan tygodnia › modal wyboru: wyszukiwanie, pusty wynik, Escape i przywracanie listy (1.6s)
+  ✓  65 [mobile-chromium] › tests/indexeddb.spec.js:211:3 › IndexedDB — trwałość i odporność danych › ponowne wgranie przepisów startowych zachowuje własne przepisy i pozostałe dane (6.2s)
+  ✓  69 [mobile-chromium] › tests/planner.spec.js:5:3 › Plan tygodnia › przypisywanie, zmiana i usuwanie posiłku (3.1s)
+  ✓  74 [mobile-chromium] › tests/pwa.spec.js:118:3 › PWA — manifest, Service Worker i tryb offline › Service Worker rejestruje się, przejmuje stronę i precache zawiera cały app shell (672ms)
+  ✓  73 [mobile-chromium] › tests/pwa.spec.js:36:3 › PWA — manifest, Service Worker i tryb offline › manifest jest kompletny, ikony mają właściwe wymiary, a linki w HTML wskazują zasoby PWA (794ms)
+  ✓  71 [mobile-chromium] › tests/planner.spec.js:117:3 › Plan tygodnia › plan trafia na listę zakupów i scala składniki z dwóch przepisów (3.3s)
+  ✓  77 [mobile-chromium] › tests/pwa.spec.js:292:3 › PWA — manifest, Service Worker i tryb offline › zdarzenie beforeinstallprompt pokazuje przycisk instalacji i wywołuje prompt (580ms)
+  ✓  78 [mobile-chromium] › tests/pwa.spec.js:317:3 › PWA — manifest, Service Worker i tryb offline › aktualizacja Service Workera: przycisk „Odśwież” i zamknięcie powiadomienia (646ms)
+  ✓  76 [mobile-chromium] › tests/pwa.spec.js:265:3 › PWA — manifest, Service Worker i tryb offline › offline: bezpośrednie wejście z adresem trasy (hash) i widok formularza działają z cache (2.4s)
+  ✓  72 [mobile-chromium] › tests/planner.spec.js:189:3 › Plan tygodnia › czyszczenie planu wymaga potwierdzenia i nie rusza listy zakupów (3.8s)
+  ✓  79 [mobile-chromium] › tests/recipe-detail.spec.js:5:3 › Szczegóły przepisu › deep link otwiera przepis z pełnymi danymi i składnikami (700ms)
+  ✓  81 [mobile-chromium] › tests/recipe-detail.spec.js:70:3 › Szczegóły przepisu › dodawanie do listy zakupów uwzględnia liczbę porcji i scala pozycje (1.2s)
+  ✓  82 [mobile-chromium] › tests/recipe-detail.spec.js:107:3 › Szczegóły przepisu › odhaczanie kroków przygotowania pokazuje postęp i gratulacje (1.2s)
+  ✓  84 [mobile-chromium] › tests/recipe-detail.spec.js:168:3 › Szczegóły przepisu › nieistniejący przepis pokazuje przyjazny komunikat (859ms)
+  -  85 [mobile-chromium] › tests/responsive.spec.js:46:3 › Responsywność i układ › brak poziomego przewijania na wszystkich szerokościach i widokach
+  -  86 [mobile-chromium] › tests/responsive.spec.js:73:3 › Responsywność i układ › nawigacja: sidebar od 1024 px, nagłówek i dolny pasek poniżej 1024 px
+  -  87 [mobile-chromium] › tests/responsive.spec.js:144:3 › Responsywność i układ › siatka katalogu zmienia liczbę kolumn wraz z szerokością ekranu
+  -  88 [mobile-chromium] › tests/responsive.spec.js:174:3 › Responsywność i układ › układ detalu, planu, zakupów i formularza na desktopie, tablecie i telefonie
+  -  89 [mobile-chromium] › tests/responsive.spec.js:276:3 › Responsywność i układ › mobile 390 i 320 px: dolna nawigacja, modal wyboru, dotyk i czytelność
+  -  90 [mobile-chromium] › tests/responsive.spec.js:445:3 › Responsywność i układ › respektuje prefers-reduced-motion
+  ✓  83 [mobile-chromium] › tests/recipe-detail.spec.js:139:3 › Szczegóły przepisu › ulubione z detalu i trwałość po odświeżeniu (1.5s)
+  ✓  80 [mobile-chromium] › tests/recipe-detail.spec.js:29:3 › Szczegóły przepisu › skalowanie porcji przelicza składniki i respektuje zakres 1–24 (3.8s)
+  ✓  91 [mobile-chromium] › tests/shopping.spec.js:16:3 › Lista zakupów › ręczne dodawanie, walidacja i scalanie pozycji (2.1s)
+  ✓  92 [mobile-chromium] › tests/shopping.spec.js:98:3 › Lista zakupów › odhaczanie, postęp, sekcja kupione, czyszczenie i usuwanie pozycji (2.4s)
+  ✓  75 [mobile-chromium] › tests/pwa.spec.js:179:3 › PWA — manifest, Service Worker i tryb offline › offline: app shell, nawigacja hash, ulubione, plan i zakupy działają bez sieci (8.9s)
+  ✓  93 [mobile-chromium] › tests/shopping.spec.js:182:3 › Lista zakupów › dodawanie z planu tygodnia na stronie zakupów i trwałość listy (2.7s)
+  ✓  94 [mobile-chromium] › tests/shopping.spec.js:223:3 › Lista zakupów › ponowne dodanie przepisu scala tylko z pozycjami niekupionymi (4.0s)
+
+  6 skipped
+  88 passed (1.2m)

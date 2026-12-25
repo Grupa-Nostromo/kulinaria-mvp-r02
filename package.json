@@ -1,0 +1,40 @@
+{
+  "name": "kulinaria-mvp-r02",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "description": "Kulinaria MVP R02 — przepisy, plan tygodnia i lista zakupów w instalowalnej aplikacji PWA (React 19).",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173",
+    "build": "vite build",
+    "build:gh": "VITE_BASE=/kulinaria-mvp-r02/ vite build --outDir dist-gh",
+    "preview": "vite preview --host 127.0.0.1 --port 4173 --strictPort",
+    "test:e2e": "npm run build && playwright test",
+    "test:e2e:report": "playwright show-report artifacts/playwright-report",
+    "record:video": "node scripts/record-demo.mjs",
+    "verify:video": "bash scripts/verify-video.sh",
+    "verify:prod": "node scripts/verify-production.mjs",
+    "deploy:gh": "gh-pages -d dist-gh --dotfiles -m \"Deploy KULINARIA MVP R02\""
+  },
+  "dependencies": {
+    "@fontsource-variable/fraunces": "6.0.0",
+    "@fontsource-variable/manrope": "6.0.0",
+    "lucide-react": "1.96.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.11.0",
+    "@playwright/test": "1.66.1",
+    "@vitejs/plugin-react": "6.4.0",
+    "gh-pages": "6.3.0",
+    "sharp": "0.34.5",
+    "vite": "8.4.6",
+    "vite-plugin-pwa": "2.0.0",
+    "workbox-window": "7.4.0",
+    "wrangler": "4.177.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

@@ -1,0 +1,29 @@
+
+> kulinaria-mvp-r02@0.2.0 build:gh
+> VITE_BASE=/kulinaria-mvp-r02/ vite build --outDir dist-gh
+
+vite v8.4.6 building client environment for production...
+transforming...
+✓ 2265 modules transformed.
+rendering chunks...
+computing gzip size...
+dist-gh/manifest.webmanifest                                    1.22 kB
+dist-gh/index.html                                              1.33 kB │ gzip:   0.61 kB
+dist-gh/assets/manrope-latin-ext-wght-normal-pZew50i2.woff2    14.43 kB
+dist-gh/assets/manrope-latin-wght-normal-DJf-PKTH.woff2        23.58 kB
+dist-gh/assets/fraunces-latin-ext-wght-normal-Dsj5qaSl.woff2   31.44 kB
+dist-gh/assets/fraunces-latin-wght-normal-C_9eyBM5.woff2       34.98 kB
+dist-gh/assets/fraunces-latin-ext-wght-italic-D5k_M-mx.woff2   38.28 kB
+dist-gh/assets/fraunces-latin-wght-italic-CKEBsifK.woff2       44.14 kB
+dist-gh/assets/index-Cjt6Z97C.css                              49.49 kB │ gzip:  10.14 kB
+dist-gh/assets/workbox-window.prod.es5-D9feCSCI.js              5.69 kB │ gzip:   2.23 kB
+dist-gh/assets/index-DXhSrIPz.js                              355.25 kB │ gzip: 109.11 kB
+
+✓ built in 213ms
+
+PWA v2.0.0
+mode      generateSW
+precache  23 entries (781.90 KiB)
+files generated
+  dist-gh/sw.js
+  dist-gh/workbox-9c191d2f.js

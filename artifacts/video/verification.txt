@@ -1,0 +1,32 @@
+WERYFIKACJA WIDEO — KULINARIA MVP R02
+Data: 2026-12-25 23:24:13 CET
+
+Pliki:
+  artifacts/video/kulinaria-mvp-r02-demo.mp4   6040 KB  (H.264, High, 1440×900, 25 kl./s, 67.64 s, 731624 b/s)
+  artifacts/video/kulinaria-mvp-r02-demo.webm  16866 KB  (vp9, 1440×900, 25 kl./s, 67.64 s)
+
+Scenariusz demonstracji (napisy polskie w obrazie):
+  1. Katalog 12 przepisów — wyszukiwanie „twaróg” (3 wyniki)
+  2. Filtry: kategoria Obiad, czas do 60 min, sortowanie Najwyżej oceniane, reset
+  3. Szczegóły „Pierogi ruskie” — ulubione, zmniejszenie porcji 4 → 2, dodanie do listy zakupów
+  4. Plan tygodnia — przypisanie 3 posiłków (pierogi, curry, żurek)
+  5. Lista zakupów — scalenie składników z przepisu i planu, odhaczenie 2 pozycji
+  6. Nowy przepis „Kluski śląskie babci Halinki” — wypełnienie formularza, podgląd składników, zapis
+  7. Tryb offline — przeładowanie strony bez sieci z cache Service Workera (bez błędów)
+  8. Powrót do sieci — dane nadal w IndexedDB (lista zakupów, plan, ulubione)
+
+Kluczowe ustalenia:
+  [OK] MP4: kodek wideo H.264
+  [OK] MP4: pikselformat yuv420p (zgodny z odtwarzaczami i przeglądarkami)
+  [OK] MP4: rozdzielczość 1440×900
+  [OK] MP4: stałe 25 kl./s
+  [OK] MP4: czas trwania 60–120 s (jest: 67.64 s)
+  [OK] MP4: faststart — skrzynka moov przed mdat (gotowe do strumieniowania)
+  [OK] MP4: ścieżka wideo bez dźwięku (napisy polskie wypalone w obrazie)
+  [OK] WebM: kodek wideo vp9 (źródło nagrania Playwright)
+  [OK] WebM: rozdzielczość 1440×900
+  [OK] Czas MP4 i WebM zgodny (67.64 s vs 67.64 s)
+  [OK] Wyciągnięto 9 klatek kontrolnych do artifacts/video/frames/
+  [OK] Zbudowano planszę kontaktową artifacts/video/frames/contact-sheet.png
+
+WYNIK: OK
