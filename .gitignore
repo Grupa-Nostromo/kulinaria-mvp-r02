@@ -1,0 +1,10 @@
+node_modules/
+dist/
+dist-gh/
+.DS_Store
+*.log.tmp
+
+# Artefakty tymczasowe Playwrighta (raport HTML i wyniki JSON są zachowywane w artifacts/)
+artifacts/test-results/
+artifacts/video/_raw/
+artifacts/video/frames/tmp-*
