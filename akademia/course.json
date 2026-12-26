@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "title": "Fundamenty kuchni",
+  "lessons": [
+    {
+      "id": "stanowisko-v1",
+      "title": "Organizacja stanowiska pracy i bezpieczeństwo w kuchni",
+      "description": "Lekcja 01 • 25 minut • bez gotowania i bez zakupów.",
+      "video": "vHEpDVrHnPU",
+      "author": "PSSE Kołobrzeg / EFSA",
+      "theory": [
+        "Mise en place: przeczytaj przepis, przygotuj potrzebne narzędzia i składniki, usuń zbędne przedmioty.",
+        "Umyj ręce mydłem, zwiąż włosy, przygotuj czysty blat. Po kontakcie z surowym mięsem ponownie umyj ręce.",
+        "Oddziel surowe mięso od gotowej żywności; używaj osobnych desek i przyborów.",
+        "Ustaw deskę stabilnie, trzymaj ostrza z dala od krawędzi blatu, nie zostawiaj noży w zlewie.",
+        "Utrzymuj podłogę suchą, używaj suchych rękawic termicznych i nie pozostawiaj gotowania bez nadzoru.",
+        "Produkty łatwo psujące się przechowuj w chłodzie zgodnie z etykietą. Sprzątaj na bieżąco."
+      ],
+      "tasks": [
+        "Umyj ręce i przygotuj czystą odzież.",
+        "Usuń zbędne przedmioty i umyj blat.",
+        "Ustaw stabilną deskę i przygotuj czyste narzędzia.",
+        "Wyznacz osobne miejsce na surowe produkty i gotowe potrawy (bez używania mięsa).",
+        "Sprawdź, czy podłoga jest sucha i przejście wolne.",
+        "Odłóż narzędzia i posprzątaj stanowisko."
+      ],
+      "question": "Test bezpieczeństwa",
+      "options": [
+        "Zaliczone",
+        "Niezaliczone"
+      ],
+      "answer": 0,
+      "quiz": [
+        {
+          "question": "Co oznacza mise en place?",
+          "options": [
+            "Przygotowanie stanowiska przed pracą",
+            "Sprzątanie wyłącznie po pracy"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Po dotknięciu surowego mięsa?",
+          "options": [
+            "Wytrzyj ręce w fartuch",
+            "Umyj ręce mydłem"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Deska po surowym drobiu?",
+          "options": [
+            "Nie używaj do gotowej żywności bez właściwego mycia i dezynfekcji",
+            "Użyj od razu do sałatki"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Gdzie odłożyć nóż?",
+          "options": [
+            "Do zlewu pod wodę",
+            "W bezpieczne widoczne miejsce"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Mokra podłoga?",
+          "options": [
+            "Usuń rozlaną ciecz",
+            "Zignoruj"
+          ],
+          "answer": 0
+        }
+      ],
+      "source": "https://www.gov.pl/web/psse-kolobrzeg/higiena-zywnosci--euchoosesafefood",
+      "review": "EFSA: materiał oznaczony PL, 15 s, dostępny pod linkiem. Odtwarzanie i język audio niepotwierdzone. Film opcjonalny; konsultacja ekspercka oczekuje."
+    }
+  ]
+}

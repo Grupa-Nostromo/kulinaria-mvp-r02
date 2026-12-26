@@ -1,0 +1,6 @@
+*{box-sizing:border-box}body{margin:0;background:#f6f1e7;color:#23372e;font:17px/1.5 system-ui}main{max-width:760px;margin:auto;padding:20px}header{padding:24px 0}h1,h2{font-family:Georgia,serif}h1{font-size:42px;margin:0}nav{display:flex;flex-wrap:wrap;gap:6px}button,a{font:inherit}button{background:#294b3c;color:white;border:0;border-radius:8px;padding:12px;margin:4px;cursor:pointer;min-height:44px}nav button[aria-current]{background:#76552c}article{background:white;border:1px solid #d8d1c4;border-radius:14px;padding:20px;margin:16px 0}label,small{display:block;margin:10px 0}input,select{font:inherit;max-width:100%}input[type=checkbox]{margin-right:12px}a{color:#245b46}progress{width:100%;accent-color:#294b3c}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #b47725;outline-offset:3px}
+
+textarea{display:block;width:100%;min-height:90px;font:inherit}select:focus-visible,textarea:focus-visible{outline:3px solid #b47725}button{max-width:100%}
+fieldset{border:1px solid #d8d1c4;border-radius:8px;margin:12px 0;padding:12px;min-width:0}legend{font-weight:600}label{min-height:44px}input[type=radio]{margin-right:10px}@media(max-width:480px){main{padding:12px}article{padding:14px}h1{font-size:34px}nav button{flex:1 1 40%;margin:0}}
+
+button:disabled{opacity:.55;cursor:not-allowed}
